@@ -1,0 +1,137 @@
+:root {
+  color-scheme: light;
+  --ink: #26302d;
+  --secondary: #5d6763;
+  --accent: #21554a;
+  --rule: #dce2df;
+  --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+  font-family: "Crimson Pro", Georgia, serif;
+  font-size: 17px;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: #fff; color: var(--ink); font-weight: 400; line-height: 1.55; -webkit-font-smoothing: antialiased; }
+a { color: inherit; text-decoration: none; text-underline-offset: .25em; }
+a:hover { color: var(--accent); }
+a:focus-visible { outline: 2px solid var(--accent); outline-offset: 5px; border-radius: 1px; }
+p, figure { margin: 0; }
+.page { width: min(100%, 1192px); padding: 90px 56px 34px; margin: 0 auto; }
+.intro { display: grid; grid-template-columns: minmax(0, .92fr) minmax(0, 1.08fr); gap: 80px; padding: 0 0 61px; }
+.identity { padding-top: 1px; }
+.identity-heading { display: flex; flex-wrap: wrap; align-items: center; column-gap: 26px; row-gap: 20px; }
+.identity-name { flex: 1 1 190px; min-width: 0; }
+h1 { margin: 0; color: var(--ink); font-size: 3.8rem; font-weight: 400; line-height: 1.02; letter-spacing: -.035em; overflow-wrap: anywhere; }
+h1 em { font-weight: 400; color: var(--accent); }
+.identity-affiliation { margin-top: 15px; font: .87rem/1.6 var(--sans); color: var(--secondary); }
+.identity-affiliation span { display: block; color: var(--accent); font-size: .82rem; letter-spacing: .035em; }
+.profile-links { display: flex; align-items: center; flex-wrap: wrap; column-gap: 26px; row-gap: 5px; margin-top: 31px; font: .84rem/1.6 var(--sans); color: var(--secondary); }
+.profile-links a { padding: 7px 0; }
+.profile-links a:hover { text-decoration: underline; }
+.email { overflow-wrap: anywhere; }
+.github-link { display: inline-flex; align-items: center; gap: 7px; }
+.github-link svg { width: 16px; height: 16px; fill: currentColor; }
+.portrait { display: block; flex: 0 0 auto; width: 120px; height: 168px; object-fit: cover; border-radius: 5px; }
+.intro-copy { padding-top: 11px; }
+.eyebrow { margin: 0 0 13px; color: var(--secondary); font: 500 .83rem/1.4 var(--sans); letter-spacing: .11em; text-transform: uppercase; }
+#about p { max-width: 31em; font-size: 1.14rem; line-height: 1.55; }
+#about p + p { margin-top: 16px; }
+.research { margin-top: 29px; }
+.research .eyebrow { margin-bottom: 7px; }
+.research p { color: var(--accent); font-size: 1.3rem; line-height: 1.3; font-weight: 500; }
+.publications { border-top: 1px solid var(--rule); padding-top: 35px; }
+.section-heading { display: flex; justify-content: space-between; gap: 20px; align-items: baseline; margin-bottom: 34px; }
+.section-heading h2 { font-size: 1.92rem; line-height: 1.2; font-weight: 400; letter-spacing: -.025em; margin: 0; }
+.publication-year { font: .85rem/1.5 "Ubuntu Mono", monospace; color: var(--secondary); }
+.publication { display: grid; grid-template-columns: minmax(0, .86fr) minmax(0, 1.14fr); gap: 44px; align-items: start; }
+.paper-figure { margin-top: 2px; min-width: 0; }
+.figure-link { display: block; padding: 15px; background: #f5f8f6; border: 1px solid #e8ece9; border-radius: 3px; transition: border-color .18s ease, background .18s ease; }
+.figure-link:hover { border-color: #b5c9c0; background: #f0f5f2; }
+.paper-figure img { display: block; width: 100%; height: auto; }
+figcaption { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; margin-top: 12px; color: var(--secondary); font: .8rem/1.6 var(--sans); }
+figcaption span:first-child { color: var(--accent); font-weight: 500; }
+.paper-info { min-width: 0; }
+.publication-meta { display: flex; gap: 11px; flex-wrap: wrap; align-items: baseline; margin-bottom: 13px; font: .83rem/1.4 var(--sans); color: var(--secondary); letter-spacing: .03em; }
+.publication-meta strong { color: var(--accent); font-weight: 600; }
+.publication-meta > span[aria-hidden] { color: #acb5b0; }
+h3 { font-size: 1.58rem; line-height: 1.22; font-weight: 500; letter-spacing: -.012em; margin: 0 0 16px; }
+h3 a:hover { text-decoration: underline; text-decoration-thickness: 1px; }
+.authors { font: .87rem/1.7 var(--sans); color: var(--secondary); margin-bottom: 13px; }
+.authors strong { color: var(--ink); font-weight: 600; box-shadow: 0 1px 0 #acbeb5; }
+.conference { font-size: 1rem; line-height: 1.45; font-style: italic; color: var(--secondary); }
+.paper-links { display: flex; align-items: center; flex-wrap: wrap; gap: 25px; margin-top: 18px; font: .85rem/1.5 var(--sans); }
+.paper-links a { padding: 8px 0 5px; border-bottom: 1px solid #c2ccc6; color: var(--accent); }
+.paper-links a:hover { border-color: var(--accent); }
+.paper-links .primary-link { font-weight: 500; border-color: var(--accent); }
+.primary-link span { display: inline-block; margin-left: 12px; }
+.education { padding-top: 34px; margin-bottom: 43px; border-top: 1px solid var(--rule); }
+.honors { margin-top: 55px; padding-top: 34px; border-top: 1px solid var(--rule); }
+.education-list, .awards-list { display: grid; grid-template-columns: minmax(0, 1.13fr) minmax(0, 1fr); gap: 76px; }
+.detail-title { margin: 0 0 27px; font-size: 1.75rem; line-height: 1.25; font-weight: 400; letter-spacing: -.02em; }
+.entry-date { margin-bottom: 7px; color: var(--secondary); font: .82rem/1.5 "Ubuntu Mono", monospace; }
+.education h3, .honors h3 { margin-bottom: 6px; font-size: 1.2rem; line-height: 1.35; font-weight: 500; letter-spacing: 0; }
+.entry-detail { color: var(--secondary); font-size: 1rem; line-height: 1.55; }
+.awards-list { padding: 0; margin: 0; list-style: none; }
+footer { display: flex; justify-content: space-between; align-items: center; gap: 24px; margin-top: 69px; border-top: 1px solid #edf0ee; padding-top: 22px; color: #6c7770; font: .8rem/1.5 var(--sans); }
+footer a:hover { text-decoration: underline; }
+.skip-link { position: absolute; left: 18px; top: -80px; background: #fff; border: 1px solid var(--accent); padding: 5px 12px; z-index: 2; }
+.skip-link:focus { top: 10px; }
+@media (max-width: 1050px) {
+  .page { padding: 65px 42px 30px; }
+  .intro { gap: 45px; grid-template-columns: minmax(0, .85fr) minmax(0, 1.15fr); }
+  h1 { font-size: 3.5rem; }
+  .identity-heading { column-gap: 21px; }
+  .portrait { width: 105px; height: 147px; }
+  .profile-links { column-gap: 20px; }
+  .publication { gap: 30px; grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr); }
+}
+@media (max-width: 940px) {
+  .intro { grid-template-columns: 1fr; gap: 36px; }
+  .identity-name { flex: 0 1 auto; }
+  .intro-copy { padding-top: 0; }
+  #about p { max-width: none; }
+  .education-list, .awards-list { gap: 40px; }
+}
+@media (max-width: 760px) {
+  .page { padding: 44px 27px 28px; max-width: 650px; }
+  .intro { display: block; padding-bottom: 35px; }
+  .identity-heading { column-gap: 22px; }
+  .portrait { width: 96px; height: 134.4px; }
+  .identity-name { flex: 1 1 145px; }
+  h1 { font-size: 2.9rem; line-height: 1.02; letter-spacing: -.03em; }
+  .identity-affiliation { margin-top: 12px; font-size: .82rem; }
+  .profile-links { margin-top: 14px; column-gap: 23px; }
+  .intro-copy { padding-top: 34px; }
+  #about p { font-size: 1.16rem; }
+  .research { margin-top: 24px; }
+  .research p { font-size: 1.2rem; }
+  .publications { padding-top: 28px; }
+  .section-heading { margin-bottom: 24px; }
+  .section-heading h2 { font-size: 1.65rem; }
+  .publication { display: flex; flex-direction: column; gap: 25px; }
+  .paper-figure { width: 100%; }
+  .figure-link { padding: 14px; }
+  h3 { font-size: 1.47rem; }
+  .paper-links { gap: 26px; }
+  .paper-links a { min-height: 40px; padding-top: 11px; }
+  .education-list, .awards-list { grid-template-columns: 1fr; gap: 26px; }
+  .education { padding-top: 28px; margin-bottom: 33px; }
+  .honors { margin-top: 37px; padding-top: 28px; }
+  .detail-title { font-size: 1.65rem; margin-bottom: 23px; }
+  footer { margin-top: 42px; }
+}
+@media (max-width: 380px) {
+  .page { padding-left: 21px; padding-right: 21px; }
+  h1 { font-size: 2.55rem; }
+  .identity-heading { column-gap: 18px; }
+  .portrait { width: 85px; height: 119px; }
+  .section-heading h2 { font-size: 1.47rem; }
+  figcaption { font-size: .77rem; }
+}
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+@media print {
+  .page { width: 100%; padding: 12px; }
+  .intro { padding-bottom: 30px; gap: 35px; }
+  h1 { font-size: 3rem; }
+  .publication { break-inside: avoid; }
+  .skip-link { display: none; }
+  footer { margin-top: 30px; }
+}

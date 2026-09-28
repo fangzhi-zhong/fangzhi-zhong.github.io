@@ -1,0 +1,14 @@
+crimson-pro-latin-variable-normal.woff2
+https://fonts.gstatic.com/s/crimsonpro/v28/q5uDsoa5M_tv7IihmnkabARboYE.woff2
+
+crimson-pro-latin-variable-italic.woff2
+https://fonts.gstatic.com/s/crimsonpro/v28/q5uBsoa5M_tv7IihmnkabARekYNwDQ.woff2
+
+ubuntu-mono-latin-regular.woff2
+https://fonts.gstatic.com/s/ubuntumono/v19/KFOjCneDtsqEr0keqCMhbCc6CsQ.woff2
+
+Crimson-Pro-OFL.txt
+https://raw.githubusercontent.com/google/fonts/main/ofl/crimsonpro/OFL.txt
+
+Ubuntu-Mono-UFL.txt
+https://raw.githubusercontent.com/google/fonts/main/ufl/ubuntumono/UFL.txt
