@@ -67,9 +67,47 @@
 
     <section id="publications" class="publications" aria-labelledby="publications-title">
       <div class="section-heading">
-        <h2 id="publications-title">Selected publication</h2>
-        <span class="publication-year">2026</span>
+        <h2 id="publications-title">Selected publications</h2>
+        <span class="publication-note">Published work &amp; manuscripts</span>
       </div>
+      <article class="publication publication--manuscript" aria-labelledby="focusvtc-title">
+        <div class="manuscript-meta">
+          <p class="manuscript-venue">ICLR 2027</p>
+          <p class="manuscript-status">Submitted</p>
+          <p class="author-role">First author</p>
+        </div>
+        <div class="paper-info">
+          <h3 id="focusvtc-title">FocusVTC: Efficient and High-Performance Visual Text Compression with Adaptive Resolution</h3>
+          <p class="authors"><strong>Fangzhi Zhong</strong>, Xuerui Qiu, Yuqi Pan, et al.</p>
+          <p class="paper-summary">Adaptive-resolution visual text compression that combines low-resolution reading with on-demand high-resolution inspection. Supervised reasoning traces and GRPO teach the model when to zoom in and how to answer using visual evidence.</p>
+          <p class="paper-result"><strong>87.4 on RULER v1</strong> at <strong>2.9× compression</strong>, including the additional local images.</p>
+        </div>
+      </article>
+      <article class="publication publication--manuscript" aria-labelledby="hylin-title">
+        <div class="manuscript-meta">
+          <p class="manuscript-venue">ICLR 2027</p>
+          <p class="manuscript-status">Submitted</p>
+          <p class="author-role">Co-first author</p>
+        </div>
+        <div class="paper-info">
+          <h3 id="hylin-title">HyLin: Modality-Aware Hybrid Attention for Efficient Long-Context Vision-Language Models</h3>
+          <p class="authors">Xuerui Qiu, <strong>Fangzhi Zhong</strong>, Shaowei Gu, et al.</p>
+          <p class="paper-summary">Modality-aware hybrid attention combines global linear attention for visual information with sliding-window attention for local text retrieval. Retaining 25% of full-attention layers preserves cross-modal interaction, with capabilities recovered through distillation and fine-tuning.</p>
+          <p class="paper-result"><strong>2.1× faster prefill</strong> and <strong>3.6× faster decoding</strong> than the full-attention teacher at 64K-token inputs (HyLin-7B).</p>
+        </div>
+      </article>
+      <article class="publication publication--manuscript" aria-labelledby="spikingbrain-title">
+        <div class="manuscript-meta">
+          <p class="manuscript-venue">In preparation</p>
+          <p class="manuscript-status">Planned submission to<br>National Science Review</p>
+        </div>
+        <div class="paper-info">
+          <h3 id="spikingbrain-title">SpikingBrain2.0: Brain-Inspired Foundation Models for Efficient Long-Context and Cross-Platform Inference</h3>
+          <p class="authors">Yuqi Pan, Jinghao Zhuang, Yupeng Feng, <strong>Fangzhi Zhong</strong>, et al.</p>
+          <p class="paper-summary">A 5B brain-inspired foundation model with dual-space sparse attention and cross-platform inference. I led vision-language model training through knowledge distillation and instruction tuning to restore image-text understanding.</p>
+          <p class="paper-result"><strong>86.90 on DocVQA.</strong> The language model achieves <strong>a 10.13× speedup in first-token generation</strong> over Qwen3-4B at a 4M-token context length.</p>
+        </div>
+      </article>
       <article class="publication" aria-labelledby="paper-title">
         <figure class="paper-figure">
           <a class="figure-link" href="assets/scenge-framework.png" aria-label="View the ScenGE framework figure at full size">

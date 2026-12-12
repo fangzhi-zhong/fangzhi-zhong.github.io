@@ -21,9 +21,12 @@ GitHub 官方指南：https://docs.github.com/en/pages/quickstart
 - 教育经历和 About Me 按用户提供的简历整理。博士入学年份及专业未在简历中明确，因此只写 Present，不补造时间或专业；团队写作 Guoqi Li’s research group。
 - 按用户要求不展示科研项目和实习经历，不提供完整简历下载。
 - 页面没有单独的项目栏；论文的 Code 按钮指向该论文作者公开的官方代码仓库。
+- 论文栏包含三篇进行中的稿件与一篇已发表 AAAI 论文。新稿件按用户提供的状态标记：FocusVTC 和 HyLin 为 Submitted to ICLR 2027；SpikingBrain2.0 为拟投 National Science Review，未标记为已投稿或已接收。
+- 新稿件未提供公开论文、PDF 或代码链接，因此暂不显示对应按钮；作者列表按截图保留 et al.，不补造完整名单。FocusVTC 标记第一作者，HyLin 标记共同第一作者并保留第二位作者顺序。
 
 ## 内容来源
 
+- 2026-12-12 新增的 FocusVTC、HyLin、SpikingBrain2.0：标题、作者顺序、贡献、投稿状态及指标均来自用户提供的论文成果截图。SpikingBrain2.0 的 DocVQA 指标属于视觉语言模型；4M 上下文下的首 token 加速指标属于语言模型，页面予以区分。
 - 姓名及 GitHub：https://github.com/fangzhi-zhong
 - 邮箱：用户提供的 zhongfangzhi2026@ia.ac.cn。
 - 研究方向：用户提供的“多模态大模型”。

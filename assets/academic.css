@@ -40,8 +40,17 @@ h1 em { font-weight: 400; color: var(--accent); }
 .publications { border-top: 1px solid var(--rule); padding-top: 35px; }
 .section-heading { display: flex; justify-content: space-between; gap: 20px; align-items: baseline; margin-bottom: 34px; }
 .section-heading h2 { font-size: 1.92rem; line-height: 1.2; font-weight: 400; letter-spacing: -.025em; margin: 0; }
-.publication-year { font: .85rem/1.5 "Ubuntu Mono", monospace; color: var(--secondary); }
+.publication-note { font: .76rem/1.5 var(--sans); color: var(--secondary); text-align: right; }
 .publication { display: grid; grid-template-columns: minmax(0, .86fr) minmax(0, 1.14fr); gap: 44px; align-items: start; }
+.publication + .publication { margin-top: 36px; padding-top: 36px; border-top: 1px solid var(--rule); }
+.publication.publication--manuscript { grid-template-columns: minmax(0, .46fr) minmax(0, 1.54fr); }
+.manuscript-meta { padding-top: 3px; }
+.manuscript-venue { color: var(--accent); font: 600 .85rem/1.5 var(--sans); }
+.manuscript-status { margin-top: 5px; color: var(--secondary); font: .8rem/1.6 var(--sans); }
+.author-role { margin-top: 16px; color: var(--accent); font-size: 1.05rem; font-style: italic; }
+.paper-summary { color: var(--secondary); font-size: 1.07rem; line-height: 1.5; }
+.paper-result { margin-top: 15px; border-left: 2px solid #bfd0c7; padding-left: 13px; color: var(--secondary); font: .82rem/1.65 var(--sans); }
+.paper-result strong { color: var(--accent); font-weight: 500; }
 .paper-figure { margin-top: 2px; min-width: 0; }
 .figure-link { display: block; padding: 15px; background: #f5f8f6; border: 1px solid #e8ece9; border-radius: 3px; transition: border-color .18s ease, background .18s ease; }
 .figure-link:hover { border-color: #b5c9c0; background: #f0f5f2; }
@@ -106,7 +115,14 @@ footer a:hover { text-decoration: underline; }
   .publications { padding-top: 28px; }
   .section-heading { margin-bottom: 24px; }
   .section-heading h2 { font-size: 1.65rem; }
+  .section-heading { flex-direction: column; gap: 6px; }
+  .publication-note { text-align: left; }
   .publication { display: flex; flex-direction: column; gap: 25px; }
+  .publication.publication--manuscript { gap: 16px; }
+  .publication + .publication { margin-top: 29px; padding-top: 29px; }
+  .manuscript-meta { padding-top: 0; }
+  .author-role { margin-top: 5px; }
+  .paper-summary { font-size: 1.08rem; }
   .paper-figure { width: 100%; }
   .figure-link { padding: 14px; }
   h3 { font-size: 1.47rem; }
